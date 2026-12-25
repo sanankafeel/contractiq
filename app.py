@@ -16,7 +16,7 @@ from contractiq.pdf_text import UnreadablePDF, read_pdf
 from contractiq.pipeline import METHODS, available_methods, check_fields, extract
 from contractiq.verify import find_page
 
-ICONS = {"Verified": ":green[✓ Verified]", "Unverified": ":orange[⚠ Unverified]", "Not found": ":gray[Not found]"}
+ICONS = {"Verified": ":green[✓ Quote found]", "Unverified": ":orange[⚠ Quote not in contract]", "Not found": ":gray[Not found]"}
 
 
 def nice(name: str, value: str | None) -> str:
@@ -79,7 +79,7 @@ name, used, document, result = st.session_state["answer"]
 fields = check_fields(result, document)
 verified = sum(f.status == "Verified" for f in fields.values())
 st.subheader(name)
-st.write(f"{METHODS[used]} · {verified} of {len(fields)} key terms found with a verified quote")
+st.write(f"{METHODS[used]} · {verified} of {len(fields)} key terms found, each quote checked against the contract")
 
 terms, dates, duties, full = st.tabs(["Key terms", "Deadlines", "Duties", "Contract text"])
 

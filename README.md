@@ -24,7 +24,7 @@ Google may use text sent on the free tier to improve its products, so use only t
 
 1. `pdf_text.py` reads the text of each page.
 2. `llm.py` sends the text to a language model, which must reply in a fixed structure (`schema.py`): a value and an exact quote for each of eight terms, plus duties and deadlines.
-3. `verify.py` searches the contract for every quote. A match gets a page number and "Verified". No match is shown as "Unverified". A term the contract does not mention is "Not found".
+3. `verify.py` searches the contract for every quote. A match shows "Quote found" and the page number. A quote that is not there is flagged "Quote not in contract". A term the contract does not mention shows "Not found".
 4. `app.py` shows the result.
 
 `baseline.py` does the same job with regular expressions and no AI, so there is something to compare the model with.
@@ -53,7 +53,7 @@ The held-out contracts (09 and 10) were not used to adjust the rules. Their mist
 ## Limits
 
 - English rental agreements with selectable text only. No scans, no Urdu.
-- "Verified" means the quote is in the contract. It does not prove that the answer was read correctly: the rules-only reader had 5 wrong answers with genuine quotes. For example, in sample 04 it reports the original rent and misses a later amendment.
+- "Quote found" means the quote is in the contract. It does not prove that the answer was read correctly: the rules-only reader had 5 wrong answers with genuine quotes. For example, in sample 04 it reports the original rent and misses a later amendment.
 - The test agreements are invented and few, so scores on real contracts may be lower.
 
 ## Files
