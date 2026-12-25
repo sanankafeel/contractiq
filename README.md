@@ -29,7 +29,7 @@ Google may use text sent on the free tier to improve its products, so use only t
 
 `baseline.py` does the same job with regular expressions and no AI, so there is something to compare the model with.
 
-AI answers are saved in `.cache/`, so reading the same contract again is free and works offline.
+AI answers are saved in `.cache/`, so reading the same contract again is free and works offline. The AI answers from the test below are in `data/saved_answers/`, so the samples open at once. To force a fresh answer, delete that folder and `.cache/`. The free Gemini tier allowed 20 requests a day per model when this was tested on 25 December 2026.
 
 ## Results
 
@@ -38,7 +38,9 @@ Ten invented agreements with eight terms each give 80 answers to check.
 | Method | Correct, all 10 | Correct, 2 held-out contracts |
 | --- | --- | --- |
 | Rules only | 55 of 80 (69%) | 6 of 16 |
-| AI (Gemini) | not measured yet | not measured yet |
+| AI (`gemini-helium`) | 79 of 80 (99%) | 16 of 16 |
+
+All 76 quotes the AI gave were found in the contracts. Its one miss: sample 03 says no deposit was taken, and the AI answered 0 where the answer key has a blank.
 
 Repeat the test with:
 
@@ -49,6 +51,10 @@ python -m pytest
 ```
 
 The held-out contracts (09 and 10) were not used to adjust the rules. Their mistakes are not printed, so that they stay a fair test.
+
+### What went wrong first
+
+The first AI run (`gemini-4-hydrogen`) scored 45 of 80. Most misses were a wrong format, such as "1 January 2026" instead of 2026-01-01, because the format rules were only in the schema and the model did not follow them there. Putting the rules in the prompt fixed it: on the three contracts repeated with the same model, the score went from 11 to 23 of 24. That model then reached its daily limit, so the full test above uses `gemini-helium`.
 
 ## Limits
 
@@ -63,6 +69,7 @@ The held-out contracts (09 and 10) were not used to adjust the rules. Their mist
 | `app.py` | Web app |
 | `contractiq/` | Reading, extraction, quote check, baseline |
 | `data/samples/`, `data/answers.json` | Test agreements and correct answers |
+| `data/saved_answers/` | AI answers for the test agreements |
 | `scripts/make_samples.py` | Recreates the test agreements |
 | `evaluate.py`, `results/` | Accuracy test and its output |
 | `tests/` | Automated tests |

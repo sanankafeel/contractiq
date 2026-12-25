@@ -1,0 +1,98 @@
+{
+  "parties": {
+    "value": "Sajid Bangash; Hamza Yousafzai",
+    "quote": "The Landlord, Mr. Sajid Bangash, and the Tenant, Mr. Hamza Yousafzai"
+  },
+  "property": {
+    "value": "Room 12 on the second floor of Khyber Student Lodge, Jamrud Road, Peshawar",
+    "quote": "Room 12 on the second floor of Khyber Student Lodge, Jamrud Road, Peshawar"
+  },
+  "monthly_rent": {
+    "value": "12000",
+    "quote": "The Tenant shall pay Rs. 15,500 on the 1st of each month. This covers rent of Rs. 12,000 and a mess charge of Rs. 3,500."
+  },
+  "security_deposit": {
+    "value": "12000",
+    "quote": "An amount of Rs. 12,000 was taken as security deposit. It will be returned within 7 days of leaving if there is no damage."
+  },
+  "start_date": {
+    "value": "2026-09-01",
+    "quote": "The room is let from 1 September 2026 to 30 June 2027."
+  },
+  "end_date": {
+    "value": "2027-06-30",
+    "quote": "The room is let from 1 September 2026 to 30 June 2027."
+  },
+  "notice_period": {
+    "value": "15 days",
+    "quote": "The Tenant must give 15 days' notice before leaving."
+  },
+  "renewal_terms": {
+    "value": "no renewal",
+    "quote": "There is no renewal."
+  },
+  "obligations": [
+    {
+      "party": "Tenant",
+      "duty": "Pay Rs. 15,500 on the 1st of each month, covering Rs. 12,000 rent and Rs. 3,500 mess charge.",
+      "quote": "The Tenant shall pay Rs. 15,500 on the 1st of each month. This covers rent of Rs. 12,000 and a mess charge of Rs. 3,500."
+    },
+    {
+      "party": "Tenant",
+      "duty": "Keep the premises clean and return them in the same condition, excluding fair wear and tear.",
+      "quote": "The Tenant shall keep the premises clean and shall hand them back in the same condition, fair wear and tear excepted."
+    },
+    {
+      "party": "Tenant",
+      "duty": "Do not sublet any part of the premises without the Landlord's written consent.",
+      "quote": "The Tenant shall not sublet the premises or any part of them without the written consent of the Landlord."
+    },
+    {
+      "party": "Landlord",
+      "duty": "Carry out structural repairs, including to the roof, main walls, and underground pipes.",
+      "quote": "The Landlord shall carry out structural repairs, including repairs to the roof, main walls and underground pipes."
+    },
+    {
+      "party": "Landlord",
+      "duty": "Return the Rs. 12,000 security deposit within 7 days of the Tenant leaving if there is no damage.",
+      "quote": "An amount of Rs. 12,000 was taken as security deposit. It will be returned within 7 days of leaving if there is no damage."
+    },
+    {
+      "party": "Tenant",
+      "duty": "Give 15 days' notice before leaving.",
+      "quote": "The Tenant must give 15 days' notice before leaving."
+    },
+    {
+      "party": "Landlord",
+      "duty": "Give 30 days' notice before raising the mess charge.",
+      "quote": "The Landlord must give 30 days' notice before raising the mess charge."
+    },
+    {
+      "party": "Tenant",
+      "duty": "Do not store explosive, flammable, or unlawful goods on the premises.",
+      "quote": "The Tenant shall not store explosive, flammable or unlawful goods on the premises."
+    }
+  ],
+  "deadlines": [
+    {
+      "what": "Pay rent and mess charge (Rs. 15,500)",
+      "when": "on the 1st of each month",
+      "quote": "The Tenant shall pay Rs. 15,500 on the 1st of each month."
+    },
+    {
+      "what": "Return security deposit if no damage",
+      "when": "within 7 days of leaving",
+      "quote": "It will be returned within 7 days of leaving if there is no damage."
+    },
+    {
+      "what": "Tenant notice to leave",
+      "when": "15 days before leaving",
+      "quote": "The Tenant must give 15 days' notice before leaving."
+    },
+    {
+      "what": "Landlord notice to raise mess charge",
+      "when": "30 days before raising the mess charge",
+      "quote": "The Landlord must give 30 days' notice before raising the mess charge."
+    }
+  ]
+}

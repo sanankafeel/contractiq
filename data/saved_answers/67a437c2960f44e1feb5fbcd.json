@@ -1,0 +1,83 @@
+{
+  "parties": {
+    "value": "Noor Rehman; Waqas Mehmood",
+    "quote": "First party (Landlord): Haji Noor Rehman. Second party (Tenant): Waqas Mehmood."
+  },
+  "property": {
+    "value": "upper portion of House 221, Gulbahar No. 2, Peshawar",
+    "quote": "the upper portion of House 221, Gulbahar No. 2, Peshawar"
+  },
+  "monthly_rent": {
+    "value": "28000",
+    "quote": "The second party shall pay Rs. 28,000 every month as rent, before the 7th."
+  },
+  "security_deposit": {
+    "value": "0",
+    "quote": "No security deposit has been taken from the second party."
+  },
+  "start_date": {
+    "value": "2026-04-01",
+    "quote": "Possession shall be given on 01/04/2026, from which date the tenancy runs"
+  },
+  "end_date": {
+    "value": "2027-03-31",
+    "quote": "and the tenancy shall expire on 31/03/2027."
+  },
+  "notice_period": {
+    "value": "1 month",
+    "quote": "If the second party wishes to vacate early, one month's prior notice is required."
+  },
+  "renewal_terms": {
+    "value": "no renewal",
+    "quote": "The deed shall not be renewed. A fresh deed is needed if both parties wish to continue."
+  },
+  "obligations": [
+    {
+      "party": "Landlord",
+      "duty": "Carry out structural repairs to the property, including the roof, main walls, and underground pipes.",
+      "quote": "The Landlord shall carry out structural repairs, including repairs to the roof, main walls and underground pipes."
+    },
+    {
+      "party": "Landlord",
+      "duty": "Give 24 hours' notice before inspecting the property at a reasonable hour.",
+      "quote": "The Landlord may inspect the premises at a reasonable hour after giving 24 hours' notice to the Tenant."
+    },
+    {
+      "party": "Tenant",
+      "duty": "Pay electricity, gas, and water bills during occupation and keep the paid receipts.",
+      "quote": "The Tenant shall pay the electricity, gas and water bills for the period of occupation and shall keep the paid receipts."
+    },
+    {
+      "party": "Tenant",
+      "duty": "Pay Rs. 28,000 in rent every month before the 7th.",
+      "quote": "The second party shall pay Rs. 28,000 every month as rent, before the 7th."
+    },
+    {
+      "party": "Tenant",
+      "duty": "Give one month's prior notice before moving out early.",
+      "quote": "If the second party wishes to vacate early, one month's prior notice is required."
+    },
+    {
+      "party": "Tenant",
+      "duty": "Do not store explosive, flammable, or unlawful goods on the property.",
+      "quote": "The Tenant shall not store explosive, flammable or unlawful goods on the premises."
+    }
+  ],
+  "deadlines": [
+    {
+      "what": "Monthly rent payment",
+      "when": "before the 7th of each month",
+      "quote": "The second party shall pay Rs. 28,000 every month as rent, before the 7th."
+    },
+    {
+      "what": "Notice before landlord inspection",
+      "when": "24 hours before inspecting",
+      "quote": "The Landlord may inspect the premises at a reasonable hour after giving 24 hours' notice to the Tenant."
+    },
+    {
+      "what": "Notice to vacate early",
+      "when": "one month before vacating",
+      "quote": "If the second party wishes to vacate early, one month's prior notice is required."
+    }
+  ]
+}

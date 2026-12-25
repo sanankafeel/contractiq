@@ -1,0 +1,88 @@
+{
+  "parties": {
+    "value": "Asad Ullah Marwat; Danish Raza",
+    "quote": "Mr. Asad Ullah Marwat, owner (hereinafter the Landlord), lets to Mr. Danish Raza (hereinafter the Tenant)"
+  },
+  "property": {
+    "value": "Bungalow 7-A, Old Bara Road, Peshawar Cantonment",
+    "quote": "Residence: Bungalow 7-A, Old Bara Road, Peshawar Cantonment."
+  },
+  "monthly_rent": {
+    "value": "120000",
+    "quote": "Monthly rent: Rupees one lakh twenty thousand only (Rs. 1,20,000)"
+  },
+  "security_deposit": {
+    "value": "360000",
+    "quote": "Security: Rupees three lakh sixty thousand only (Rs. 3,60,000), refundable without interest."
+  },
+  "start_date": {
+    "value": "2026-07-01",
+    "quote": "with effect from the first day of July 2026."
+  },
+  "end_date": {
+    "value": "2028-06-30",
+    "quote": "The tenancy is for a fixed period of two years with effect from the first day of July 2026."
+  },
+  "notice_period": {
+    "value": "3 months",
+    "quote": "During the first year neither side may end the tenancy. After that, the Tenant may leave on giving three months' notice."
+  },
+  "renewal_terms": {
+    "value": "by agreement",
+    "quote": "Any extension shall need the consent of both sides and a new rent."
+  },
+  "obligations": [
+    {
+      "party": "Tenant",
+      "duty": "Pay the monthly rent of Rs. 1,20,000 within the first five days of each month.",
+      "quote": "Monthly rent: Rupees one lakh twenty thousand only (Rs. 1,20,000), to be paid within the first five days of the month."
+    },
+    {
+      "party": "Landlord",
+      "duty": "Carry out structural repairs to the roof, main walls, and underground pipes.",
+      "quote": "The Landlord shall carry out structural repairs, including repairs to the roof, main walls and underground pipes."
+    },
+    {
+      "party": "Tenant",
+      "duty": "Pay electricity, gas, and water bills during occupation and keep the paid receipts.",
+      "quote": "The Tenant shall pay the electricity, gas and water bills for the period of occupation and shall keep the paid receipts."
+    },
+    {
+      "party": "Landlord",
+      "duty": "Refund the Rs. 3,60,000 security deposit without interest.",
+      "quote": "Security: Rupees three lakh sixty thousand only (Rs. 3,60,000), refundable without interest."
+    },
+    {
+      "party": "Landlord",
+      "duty": "Not end the tenancy during the first year.",
+      "quote": "During the first year neither side may end the tenancy."
+    },
+    {
+      "party": "Tenant",
+      "duty": "Not end the tenancy during the first year, and give three months' notice if leaving after that.",
+      "quote": "During the first year neither side may end the tenancy. After that, the Tenant may leave on giving three months' notice."
+    },
+    {
+      "party": "Tenant",
+      "duty": "Not store explosive, flammable, or unlawful goods on the premises.",
+      "quote": "The Tenant shall not store explosive, flammable or unlawful goods on the premises."
+    }
+  ],
+  "deadlines": [
+    {
+      "what": "Pay monthly rent",
+      "when": "within the first five days of each month",
+      "quote": "Monthly rent: Rupees one lakh twenty thousand only (Rs. 1,20,000), to be paid within the first five days of the month."
+    },
+    {
+      "what": "Give notice before inspecting the premises",
+      "when": "24 hours before the inspection",
+      "quote": "The Landlord may inspect the premises at a reasonable hour after giving 24 hours' notice to the Tenant."
+    },
+    {
+      "what": "Give notice to end the tenancy early after the first year",
+      "when": "3 months before leaving",
+      "quote": "During the first year neither side may end the tenancy. After that, the Tenant may leave on giving three months' notice."
+    }
+  ]
+}

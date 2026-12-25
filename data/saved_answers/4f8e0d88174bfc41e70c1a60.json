@@ -1,0 +1,83 @@
+{
+  "parties": {
+    "value": "Kamran Yousaf; Bilal Shinwari",
+    "quote": "Mr. Kamran Yousaf (the \"Landlord\") and Mr. Bilal Shinwari (the \"Tenant\")"
+  },
+  "property": {
+    "value": "House 14, Street 6, Phase 3, Hayatabad, Peshawar",
+    "quote": "the house situated at House 14, Street 6, Phase 3, Hayatabad, Peshawar."
+  },
+  "monthly_rent": {
+    "value": "45000",
+    "quote": "a monthly rent of PKR 45,000"
+  },
+  "security_deposit": {
+    "value": "90000",
+    "quote": "a refundable security deposit of PKR 90,000"
+  },
+  "start_date": {
+    "value": "2026-01-01",
+    "quote": "commences on 1 January 2026"
+  },
+  "end_date": {
+    "value": "2026-12-31",
+    "quote": "ends on 31 December 2026."
+  },
+  "notice_period": {
+    "value": "2 months",
+    "quote": "Either side may end this agreement early by giving two months' written notice."
+  },
+  "renewal_terms": {
+    "value": "by agreement",
+    "quote": "This agreement may be renewed by mutual agreement in writing."
+  },
+  "obligations": [
+    {
+      "party": "Tenant",
+      "duty": "Pay the monthly rent of PKR 45,000 on or before the 5th of each month.",
+      "quote": "The Tenant shall pay a monthly rent of PKR 45,000 on or before the 5th of each month."
+    },
+    {
+      "party": "Tenant",
+      "duty": "Keep the property clean and return it in the same condition, allowing for fair wear and tear.",
+      "quote": "The Tenant shall keep the premises clean and shall hand them back in the same condition, fair wear and tear excepted."
+    },
+    {
+      "party": "Tenant",
+      "duty": "Do not sublet any part of the property without the Landlord's written consent.",
+      "quote": "The Tenant shall not sublet the premises or any part of them without the written consent of the Landlord."
+    },
+    {
+      "party": "Landlord",
+      "duty": "Carry out structural repairs, including to the roof, main walls, and underground pipes.",
+      "quote": "The Landlord shall carry out structural repairs, including repairs to the roof, main walls and underground pipes."
+    },
+    {
+      "party": "Landlord",
+      "duty": "Return the refundable security deposit of PKR 90,000 within 15 days after the house is vacated.",
+      "quote": "The Tenant has paid a refundable security deposit of PKR 90,000, which the Landlord shall return within 15 days of the house being vacated."
+    },
+    {
+      "party": "Tenant",
+      "duty": "Do not store explosive, flammable, or unlawful goods on the property.",
+      "quote": "The Tenant shall not store explosive, flammable or unlawful goods on the premises."
+    }
+  ],
+  "deadlines": [
+    {
+      "what": "Pay monthly rent",
+      "when": "on or before the 5th of each month",
+      "quote": "The Tenant shall pay a monthly rent of PKR 45,000 on or before the 5th of each month."
+    },
+    {
+      "what": "Return security deposit",
+      "when": "within 15 days of vacating the house",
+      "quote": "The Tenant has paid a refundable security deposit of PKR 90,000, which the Landlord shall return within 15 days of the house being vacated."
+    },
+    {
+      "what": "Give written notice to end agreement early",
+      "when": "two months in advance",
+      "quote": "Either side may end this agreement early by giving two months' written notice."
+    }
+  ]
+}

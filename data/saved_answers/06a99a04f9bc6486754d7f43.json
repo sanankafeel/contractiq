@@ -1,0 +1,93 @@
+{
+  "parties": {
+    "value": "Nasreen Gul; Fawad Khalil",
+    "quote": "Mrs. Nasreen Gul (the \"Landlord\") and Mr. Fawad Khalil (the \"Tenant\")"
+  },
+  "property": {
+    "value": "House 88, Sector E-2, Phase 1, Hayatabad, Peshawar",
+    "quote": "The premises are House 88, Sector E-2, Phase 1, Hayatabad, Peshawar."
+  },
+  "monthly_rent": {
+    "value": "50000",
+    "quote": "The total rent for the year is PKR 600,000, payable in twelve equal monthly instalments"
+  },
+  "security_deposit": {
+    "value": "100000",
+    "quote": "a security deposit equal to two monthly instalments, that is PKR 100,000."
+  },
+  "start_date": {
+    "value": "2026-10-01",
+    "quote": "from 1 October 2026"
+  },
+  "end_date": {
+    "value": "2027-09-30",
+    "quote": "until 30 September 2027."
+  },
+  "notice_period": {
+    "value": "90 days",
+    "quote": "Should the Tenant wish to terminate early, ninety (90) days' advance notice in writing must be served on the Landlord."
+  },
+  "renewal_terms": {
+    "value": "automatic",
+    "quote": "The lease will be automatically renewed for one year unless notice of non-renewal is given one month before expiry."
+  },
+  "obligations": [
+    {
+      "party": "Tenant",
+      "duty": "Pay the yearly rent in twelve equal monthly instalments on or before the 3rd of each month.",
+      "quote": "The total rent for the year is PKR 600,000, payable in twelve equal monthly instalments, each on or before the 3rd of the month."
+    },
+    {
+      "party": "Tenant",
+      "duty": "Do not sublet any part of the premises without the Landlord's written consent.",
+      "quote": "The Tenant shall not sublet the premises or any part of them without the written consent of the Landlord."
+    },
+    {
+      "party": "Landlord",
+      "duty": "Carry out structural repairs, including repairs to the roof, main walls, and underground pipes.",
+      "quote": "The Landlord shall carry out structural repairs, including repairs to the roof, main walls and underground pipes."
+    },
+    {
+      "party": "Landlord",
+      "duty": "Give 24 hours' notice before inspecting the premises at a reasonable hour.",
+      "quote": "The Landlord may inspect the premises at a reasonable hour after giving 24 hours' notice to the Tenant."
+    },
+    {
+      "party": "Tenant",
+      "duty": "Lodge a security deposit equal to two monthly instalments (PKR 100,000).",
+      "quote": "The Tenant shall lodge a security deposit equal to two monthly instalments, that is PKR 100,000."
+    },
+    {
+      "party": "Tenant",
+      "duty": "Serve 90 days' advance written notice to terminate the lease early.",
+      "quote": "Should the Tenant wish to terminate early, ninety (90) days' advance notice in writing must be served on the Landlord."
+    },
+    {
+      "party": "Tenant",
+      "duty": "Do not store explosive, flammable, or unlawful goods on the premises.",
+      "quote": "The Tenant shall not store explosive, flammable or unlawful goods on the premises."
+    }
+  ],
+  "deadlines": [
+    {
+      "what": "Pay monthly rent instalment",
+      "when": "on or before the 3rd of each month",
+      "quote": "payable in twelve equal monthly instalments, each on or before the 3rd of the month."
+    },
+    {
+      "what": "Notice before Landlord inspection",
+      "when": "24 hours before inspection",
+      "quote": "The Landlord may inspect the premises at a reasonable hour after giving 24 hours' notice to the Tenant."
+    },
+    {
+      "what": "Written notice to terminate early",
+      "when": "90 days in advance",
+      "quote": "Should the Tenant wish to terminate early, ninety (90) days' advance notice in writing must be served on the Landlord."
+    },
+    {
+      "what": "Notice of non-renewal",
+      "when": "one month before expiry",
+      "quote": "unless notice of non-renewal is given one month before expiry."
+    }
+  ]
+}

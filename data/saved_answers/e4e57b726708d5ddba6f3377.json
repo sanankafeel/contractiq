@@ -1,0 +1,83 @@
+{
+  "parties": {
+    "value": "Farzana Bibi; Imran Orakzai",
+    "quote": "Agreement between Ms. Farzana Bibi (the \"Landlord\") and Mr. Imran Orakzai (the \"Tenant\")."
+  },
+  "property": {
+    "value": "House 9, Lane 2, Faqirabad, Peshawar",
+    "quote": "The Landlord rents out the house located at House 9, Lane 2, Faqirabad, Peshawar."
+  },
+  "monthly_rent": {
+    "value": "32000",
+    "quote": "The monthly rent is PKR 32,000"
+  },
+  "security_deposit": {
+    "value": "64000",
+    "quote": "The Tenant has paid a security deposit of PKR 64,000."
+  },
+  "start_date": {
+    "value": "2026-06-10",
+    "quote": "The tenancy starts on 10 June 2026"
+  },
+  "end_date": {
+    "value": "2027-06-09",
+    "quote": "continues until 9 June 2027."
+  },
+  "notice_period": {
+    "value": null,
+    "quote": null
+  },
+  "renewal_terms": {
+    "value": null,
+    "quote": null
+  },
+  "obligations": [
+    {
+      "party": "Tenant",
+      "duty": "Pay the monthly rent of PKR 32,000 by bank transfer by the 10th of each month.",
+      "quote": "The monthly rent is PKR 32,000, payable by the 10th of each month by bank transfer."
+    },
+    {
+      "party": "Tenant",
+      "duty": "Do not sublet any part of the property without the landlord's written permission.",
+      "quote": "The Tenant shall not sublet the premises or any part of them without the written consent of the Landlord."
+    },
+    {
+      "party": "Landlord",
+      "duty": "Carry out structural repairs, including to the roof, main walls, and underground pipes.",
+      "quote": "The Landlord shall carry out structural repairs, including repairs to the roof, main walls and underground pipes."
+    },
+    {
+      "party": "Landlord",
+      "duty": "Give 24 hours' notice before inspecting the property at a reasonable hour.",
+      "quote": "The Landlord may inspect the premises at a reasonable hour after giving 24 hours' notice to the Tenant."
+    },
+    {
+      "party": "Tenant",
+      "duty": "Tell the landlord about any leak or electrical fault within 3 days.",
+      "quote": "The Tenant shall inform the Landlord within 3 days of any leak or electrical fault."
+    },
+    {
+      "party": "Tenant",
+      "duty": "Do not store explosive, flammable, or unlawful goods on the property.",
+      "quote": "The Tenant shall not store explosive, flammable or unlawful goods on the premises."
+    }
+  ],
+  "deadlines": [
+    {
+      "what": "Pay monthly rent",
+      "when": "by the 10th of each month",
+      "quote": "The monthly rent is PKR 32,000, payable by the 10th of each month by bank transfer."
+    },
+    {
+      "what": "Give notice before inspection",
+      "when": "24 hours before inspecting the property",
+      "quote": "The Landlord may inspect the premises at a reasonable hour after giving 24 hours' notice to the Tenant."
+    },
+    {
+      "what": "Report any leak or electrical fault",
+      "when": "within 3 days",
+      "quote": "The Tenant shall inform the Landlord within 3 days of any leak or electrical fault."
+    }
+  ]
+}

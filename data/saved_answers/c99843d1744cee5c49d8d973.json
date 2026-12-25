@@ -1,0 +1,78 @@
+{
+  "parties": {
+    "value": "Zahid Mohmand; Shahzaib Tareen",
+    "quote": "Mr. Zahid Mohmand (Landlord) and Mr. Shahzaib Tareen (Tenant)"
+  },
+  "property": {
+    "value": "House 31, Canal View, Charsadda Road, Peshawar",
+    "quote": "House 31, Canal View, Charsadda Road, Peshawar"
+  },
+  "monthly_rent": {
+    "value": "47000",
+    "quote": "The parties settled on Rs. 47,000 a month, and that is the rent payable."
+  },
+  "security_deposit": {
+    "value": "94000",
+    "quote": "The Tenant paid two months' rent, Rs. 94,000 in total, as a refundable deposit."
+  },
+  "start_date": {
+    "value": "2026-12-05",
+    "quote": "The Tenant moved in on 5 December 2026, and the tenancy is counted from that date."
+  },
+  "end_date": {
+    "value": null,
+    "quote": "No closing date has been fixed."
+  },
+  "notice_period": {
+    "value": "1 month",
+    "quote": "The Tenant shall give the Landlord one month's notice before vacating."
+  },
+  "renewal_terms": {
+    "value": null,
+    "quote": null
+  },
+  "obligations": [
+    {
+      "party": "Tenant",
+      "duty": "Keep the property clean and return it in the same condition, allowing for fair wear and tear.",
+      "quote": "The Tenant shall keep the premises clean and shall hand them back in the same condition, fair wear and tear excepted."
+    },
+    {
+      "party": "Tenant",
+      "duty": "Do not sublet any part of the property without the Landlord's written consent.",
+      "quote": "The Tenant shall not sublet the premises or any part of them without the written consent of the Landlord."
+    },
+    {
+      "party": "Landlord",
+      "duty": "Handle structural repairs, including the roof, main walls, and underground pipes.",
+      "quote": "The Landlord shall carry out structural repairs, including repairs to the roof, main walls and underground pipes."
+    },
+    {
+      "party": "Tenant",
+      "duty": "Give the Landlord one month's notice before moving out.",
+      "quote": "The Tenant shall give the Landlord one month's notice before vacating."
+    },
+    {
+      "party": "Landlord",
+      "duty": "Repaint the house within 60 days of the tenancy starting.",
+      "quote": "The Landlord shall repaint the house within 60 days of the start of the tenancy."
+    },
+    {
+      "party": "Tenant",
+      "duty": "Do not keep explosive, flammable, or illegal items on the property.",
+      "quote": "The Tenant shall not store explosive, flammable or unlawful goods on the premises."
+    }
+  ],
+  "deadlines": [
+    {
+      "what": "Give notice before moving out",
+      "when": "one month before vacating",
+      "quote": "The Tenant shall give the Landlord one month's notice before vacating."
+    },
+    {
+      "what": "Repaint the house",
+      "when": "within 60 days of the start of the tenancy",
+      "quote": "The Landlord shall repaint the house within 60 days of the start of the tenancy."
+    }
+  ]
+}

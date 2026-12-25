@@ -1,0 +1,83 @@
+{
+  "parties": {
+    "value": "Rizwan Akhtar; Saima Wazir",
+    "quote": "Mr. Rizwan Akhtar, who owns the flat and is called the Landlord, and Mrs. Saima Wazir, who takes it on rent and is called the Tenant."
+  },
+  "property": {
+    "value": "First floor, Al-Madina Plaza, Kohat Road, Peshawar",
+    "quote": "The flat is on the first floor of Al-Madina Plaza, Kohat Road, Peshawar."
+  },
+  "monthly_rent": {
+    "value": "41000",
+    "quote": "the Tenant shall pay the Landlord PKR 41,000 each month"
+  },
+  "security_deposit": {
+    "value": "82000",
+    "quote": "The Landlord holds PKR 82,000 from the Tenant against damage and unpaid bills, to be given back at the end of the tenancy."
+  },
+  "start_date": {
+    "value": "2026-11-16",
+    "quote": "twelve months beginning on 16 November 2026."
+  },
+  "end_date": {
+    "value": "2027-11-15",
+    "quote": "twelve months beginning on 16 November 2026."
+  },
+  "notice_period": {
+    "value": "45 days",
+    "quote": "Either party wishing to end the contract sooner shall tell the other in writing 45 days beforehand."
+  },
+  "renewal_terms": {
+    "value": "tenant option",
+    "quote": "When the twelve months are over, the Tenant may continue for another twelve months on the same terms by telling the Landlord in writing."
+  },
+  "obligations": [
+    {
+      "party": "Tenant",
+      "duty": "Pay PKR 41,000 rent each month by the 8th.",
+      "quote": "the Tenant shall pay the Landlord PKR 41,000 each month, not later than the 8th."
+    },
+    {
+      "party": "Landlord",
+      "duty": "Carry out structural repairs to the roof, main walls, and underground pipes.",
+      "quote": "The Landlord shall carry out structural repairs, including repairs to the roof, main walls and underground pipes."
+    },
+    {
+      "party": "Tenant",
+      "duty": "Pay electricity, gas, and water bills for the period of occupation and keep the paid receipts.",
+      "quote": "The Tenant shall pay the electricity, gas and water bills for the period of occupation and shall keep the paid receipts."
+    },
+    {
+      "party": "Landlord",
+      "duty": "Return the PKR 82,000 security deposit at the end of the tenancy.",
+      "quote": "The Landlord holds PKR 82,000 from the Tenant against damage and unpaid bills, to be given back at the end of the tenancy."
+    },
+    {
+      "party": "Tenant",
+      "duty": "Do not store explosive, flammable, or unlawful goods on the premises.",
+      "quote": "The Tenant shall not store explosive, flammable or unlawful goods on the premises."
+    }
+  ],
+  "deadlines": [
+    {
+      "what": "Monthly rent payment",
+      "when": "not later than the 8th of each month",
+      "quote": "the Tenant shall pay the Landlord PKR 41,000 each month, not later than the 8th."
+    },
+    {
+      "what": "Notice before Landlord inspection",
+      "when": "24 hours beforehand",
+      "quote": "The Landlord may inspect the premises at a reasonable hour after giving 24 hours' notice to the Tenant."
+    },
+    {
+      "what": "Return of security deposit",
+      "when": "at the end of the tenancy",
+      "quote": "The Landlord holds PKR 82,000 from the Tenant against damage and unpaid bills, to be given back at the end of the tenancy."
+    },
+    {
+      "what": "Written notice to end tenancy early",
+      "when": "45 days beforehand",
+      "quote": "Either party wishing to end the contract sooner shall tell the other in writing 45 days beforehand."
+    }
+  ]
+}

@@ -7,6 +7,7 @@
 import json
 import re
 import sys
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from dotenv import load_dotenv
@@ -48,12 +49,15 @@ def main() -> None:
     method = sys.argv[1]
     correct = json.loads((ROOT / "data" / "answers.json").read_text(encoding="utf-8"))
     rows, by_field = [], {field: 0 for field in FIELDS}
+    documents = {name: read_pdf(ROOT / "data" / "samples" / f"{name}.pdf") for name in correct}
+    try:
+        with ThreadPoolExecutor(max_workers=2) as pool:
+            results = dict(zip(documents, pool.map(lambda d: extract(d, method), documents.values())))
+    except ModelError as error:
+        sys.exit(f"Stopped: {error} Finished contracts are saved, so running this again continues from here.")
     for name, expected in correct.items():
-        document = read_pdf(ROOT / "data" / "samples" / f"{name}.pdf")
-        try:
-            checked = check_fields(extract(document, method), document)
-        except ModelError as error:
-            sys.exit(f"Stopped at {name}: {error}")
+        document = documents[name]
+        checked = check_fields(results[name], document)
         for field in FIELDS:
             result = checked[field]
             ok = is_correct(field, result.value, expected[field])

@@ -1,0 +1,98 @@
+{
+  "parties": {
+    "value": "Shazia Durrani; Hira Afridi",
+    "quote": "between Mrs. Shazia Durrani, hereinafter called the Landlord, and Ms. Hira Afridi, hereinafter called the Tenant."
+  },
+  "property": {
+    "value": "Flat 3-B, Rose Apartments, University Town, Peshawar",
+    "quote": "Premises: Flat 3-B, Rose Apartments, University Town, Peshawar."
+  },
+  "monthly_rent": {
+    "value": "38500",
+    "quote": "Rent is fixed at Rs. 38,500 per month"
+  },
+  "security_deposit": {
+    "value": "77000",
+    "quote": "A sum of Rs. 77,000 is held by the Landlord as security and is refundable when the Tenant leaves, less any damage."
+  },
+  "start_date": {
+    "value": "2026-02-15",
+    "quote": "Term: eleven months starting from 15 February 2026."
+  },
+  "end_date": {
+    "value": "2027-01-14",
+    "quote": "Term: eleven months starting from 15 February 2026."
+  },
+  "notice_period": {
+    "value": "30 days",
+    "quote": "The Tenant may leave before the end of the term after giving 30 days' notice in writing."
+  },
+  "renewal_terms": {
+    "value": "automatic",
+    "quote": "At the end of the term this agreement renews automatically for a further eleven months unless either side objects in writing."
+  },
+  "obligations": [
+    {
+      "party": "Tenant",
+      "duty": "Pay monthly rent of Rs. 38,500 in advance by the 10th of each month.",
+      "quote": "Rent is fixed at Rs. 38,500 per month, payable in advance by the 10th of every month."
+    },
+    {
+      "party": "Tenant",
+      "duty": "Do not sublet any part of the premises without the Landlord's written consent.",
+      "quote": "The Tenant shall not sublet the premises or any part of them without the written consent of the Landlord."
+    },
+    {
+      "party": "Landlord",
+      "duty": "Carry out structural repairs to the roof, main walls, and underground pipes.",
+      "quote": "The Landlord shall carry out structural repairs, including repairs to the roof, main walls and underground pipes."
+    },
+    {
+      "party": "Landlord",
+      "duty": "Give 24 hours' notice before inspecting the premises at a reasonable hour.",
+      "quote": "The Landlord may inspect the premises at a reasonable hour after giving 24 hours' notice to the Tenant."
+    },
+    {
+      "party": "Landlord",
+      "duty": "Refund the Rs. 77,000 security deposit when the Tenant leaves, minus any damage.",
+      "quote": "A sum of Rs. 77,000 is held by the Landlord as security and is refundable when the Tenant leaves, less any damage."
+    },
+    {
+      "party": "Tenant",
+      "duty": "Give 30 days' written notice if leaving before the end of the term.",
+      "quote": "The Tenant may leave before the end of the term after giving 30 days' notice in writing."
+    },
+    {
+      "party": "Tenant",
+      "duty": "Do not store explosive, flammable, or unlawful goods on the premises.",
+      "quote": "The Tenant shall not store explosive, flammable or unlawful goods on the premises."
+    }
+  ],
+  "deadlines": [
+    {
+      "what": "Pay monthly rent in advance",
+      "when": "by the 10th of every month",
+      "quote": "Rent is fixed at Rs. 38,500 per month, payable in advance by the 10th of every month."
+    },
+    {
+      "what": "Late fee of Rs. 500 applies",
+      "when": "for each week of delay",
+      "quote": "A late fee of Rs. 500 applies for each week of delay."
+    },
+    {
+      "what": "Landlord inspection notice",
+      "when": "24 hours before inspection",
+      "quote": "The Landlord may inspect the premises at a reasonable hour after giving 24 hours' notice to the Tenant."
+    },
+    {
+      "what": "Refund security deposit",
+      "when": "when the Tenant leaves",
+      "quote": "A sum of Rs. 77,000 is held by the Landlord as security and is refundable when the Tenant leaves, less any damage."
+    },
+    {
+      "what": "Written notice to leave early",
+      "when": "30 days before leaving",
+      "quote": "The Tenant may leave before the end of the term after giving 30 days' notice in writing."
+    }
+  ]
+}

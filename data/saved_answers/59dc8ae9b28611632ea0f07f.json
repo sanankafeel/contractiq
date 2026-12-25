@@ -1,0 +1,83 @@
+{
+  "parties": {
+    "value": "Tariq Jamil Khattak; Usman Ghani",
+    "quote": "Mr. Tariq Jamil Khattak (\"Landlord\") and Mr. Usman Ghani (\"Tenant\")."
+  },
+  "property": {
+    "value": "Apartment 502, City Towers, Warsak Road, Peshawar",
+    "quote": "The property is Apartment 502, City Towers, Warsak Road, Peshawar."
+  },
+  "monthly_rent": {
+    "value": "55000",
+    "quote": "Amendment agreed before signing: the monthly rent stated above is reduced to PKR 55,000 for the whole of the first year."
+  },
+  "security_deposit": {
+    "value": "180000",
+    "quote": "The security deposit is PKR 180,000 and is refundable within 30 days of moving out."
+  },
+  "start_date": {
+    "value": "2026-05-01",
+    "quote": "The lease begins on May 1, 2026"
+  },
+  "end_date": {
+    "value": "2028-04-30",
+    "quote": "and expires on April 30, 2028."
+  },
+  "notice_period": {
+    "value": "60 days",
+    "quote": "The Tenant may end the lease after the first six months by giving 60 days' written notice."
+  },
+  "renewal_terms": {
+    "value": "tenant option",
+    "quote": "The Tenant has the option to renew for one further year at a rent ten percent higher."
+  },
+  "obligations": [
+    {
+      "party": "Tenant",
+      "duty": "Pay rent every month on the 1st of the month.",
+      "quote": "The Tenant agrees to pay rent of PKR 60,000 per month, due on the 1st of each month."
+    },
+    {
+      "party": "Tenant",
+      "duty": "Keep the premises clean and return them in the same condition, fair wear and tear excepted.",
+      "quote": "The Tenant shall keep the premises clean and shall hand them back in the same condition, fair wear and tear excepted."
+    },
+    {
+      "party": "Tenant",
+      "duty": "Do not sublet any part of the premises without the Landlord's written consent.",
+      "quote": "The Tenant shall not sublet the premises or any part of them without the written consent of the Landlord."
+    },
+    {
+      "party": "Landlord",
+      "duty": "Carry out structural repairs to the roof, main walls, and underground pipes.",
+      "quote": "The Landlord shall carry out structural repairs, including repairs to the roof, main walls and underground pipes."
+    },
+    {
+      "party": "Tenant",
+      "duty": "Deposit PKR 10,000 with the building office for the electricity meter.",
+      "quote": "The Tenant shall deposit PKR 10,000 with the building office for the electricity meter."
+    },
+    {
+      "party": "Tenant",
+      "duty": "Do not store explosive, flammable, or unlawful goods on the premises.",
+      "quote": "The Tenant shall not store explosive, flammable or unlawful goods on the premises."
+    }
+  ],
+  "deadlines": [
+    {
+      "what": "Pay monthly rent",
+      "when": "on the 1st of each month",
+      "quote": "due on the 1st of each month."
+    },
+    {
+      "what": "Refund the security deposit",
+      "when": "within 30 days of moving out",
+      "quote": "refundable within 30 days of moving out."
+    },
+    {
+      "what": "Give written notice to end the lease early",
+      "when": "60 days in advance after the first six months",
+      "quote": "The Tenant may end the lease after the first six months by giving 60 days' written notice."
+    }
+  ]
+}
