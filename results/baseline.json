@@ -1,0 +1,743 @@
+{
+  "summary": {
+    "method": "baseline",
+    "correct": "55/80",
+    "accuracy": 0.688,
+    "held_out_correct": "6/16",
+    "answers_with_verified_quote": "55/55",
+    "wrong_answers_shown": 5,
+    "missing_terms_left_blank": "5/5",
+    "correct_by_field": {
+      "parties": "8/10",
+      "property": "4/10",
+      "monthly_rent": "6/10",
+      "security_deposit": "8/10",
+      "start_date": "7/10",
+      "end_date": "7/10",
+      "notice_period": "7/10",
+      "renewal_terms": "8/10"
+    }
+  },
+  "rows": [
+    {
+      "contract": "01_house_hayatabad",
+      "field": "parties",
+      "expected": "Kamran Yousaf; Bilal Shinwari",
+      "got": "Kamran Yousaf; Bilal Shinwari",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "01_house_hayatabad",
+      "field": "property",
+      "expected": "House 14, Street 6, Phase 3, Hayatabad, Peshawar",
+      "got": "House 14, Street 6, Phase 3, Hayatabad, Peshawar",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "01_house_hayatabad",
+      "field": "monthly_rent",
+      "expected": "45000",
+      "got": "45000",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "01_house_hayatabad",
+      "field": "security_deposit",
+      "expected": "90000",
+      "got": "90000",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "01_house_hayatabad",
+      "field": "start_date",
+      "expected": "2026-01-01",
+      "got": "2026-01-01",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "01_house_hayatabad",
+      "field": "end_date",
+      "expected": "2026-12-31",
+      "got": "2026-12-31",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "01_house_hayatabad",
+      "field": "notice_period",
+      "expected": "2 months",
+      "got": "2 months",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "01_house_hayatabad",
+      "field": "renewal_terms",
+      "expected": "by agreement",
+      "got": "by agreement",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "02_flat_university_town",
+      "field": "parties",
+      "expected": "Shazia Durrani; Hira Afridi",
+      "got": "Shazia Durrani; Hira Afridi",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "02_flat_university_town",
+      "field": "property",
+      "expected": "Flat 3-B, Rose Apartments, University Town, Peshawar",
+      "got": null,
+      "correct": false,
+      "status": "Not found",
+      "held_out": false
+    },
+    {
+      "contract": "02_flat_university_town",
+      "field": "monthly_rent",
+      "expected": "38500",
+      "got": "38500",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "02_flat_university_town",
+      "field": "security_deposit",
+      "expected": "77000",
+      "got": "77000",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "02_flat_university_town",
+      "field": "start_date",
+      "expected": "2026-02-15",
+      "got": "2026-02-15",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "02_flat_university_town",
+      "field": "end_date",
+      "expected": "2027-01-14",
+      "got": null,
+      "correct": false,
+      "status": "Not found",
+      "held_out": false
+    },
+    {
+      "contract": "02_flat_university_town",
+      "field": "notice_period",
+      "expected": "30 days",
+      "got": "30 days",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "02_flat_university_town",
+      "field": "renewal_terms",
+      "expected": "automatic",
+      "got": "automatic",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "03_portion_gulbahar",
+      "field": "parties",
+      "expected": "Noor Rehman; Waqas Mehmood",
+      "got": null,
+      "correct": false,
+      "status": "Not found",
+      "held_out": false
+    },
+    {
+      "contract": "03_portion_gulbahar",
+      "field": "property",
+      "expected": "Upper portion of House 221, Gulbahar No. 2, Peshawar",
+      "got": null,
+      "correct": false,
+      "status": "Not found",
+      "held_out": false
+    },
+    {
+      "contract": "03_portion_gulbahar",
+      "field": "monthly_rent",
+      "expected": "28000",
+      "got": "28000",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "03_portion_gulbahar",
+      "field": "security_deposit",
+      "expected": null,
+      "got": null,
+      "correct": true,
+      "status": "Not found",
+      "held_out": false
+    },
+    {
+      "contract": "03_portion_gulbahar",
+      "field": "start_date",
+      "expected": "2026-04-01",
+      "got": "2027-03-31",
+      "correct": false,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "03_portion_gulbahar",
+      "field": "end_date",
+      "expected": "2027-03-31",
+      "got": "2027-03-31",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "03_portion_gulbahar",
+      "field": "notice_period",
+      "expected": "1 months",
+      "got": null,
+      "correct": false,
+      "status": "Not found",
+      "held_out": false
+    },
+    {
+      "contract": "03_portion_gulbahar",
+      "field": "renewal_terms",
+      "expected": "no renewal",
+      "got": "no renewal",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "04_apartment_amended",
+      "field": "parties",
+      "expected": "Tariq Jamil Khattak; Usman Ghani",
+      "got": "Tariq Jamil Khattak; Usman Ghani",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "04_apartment_amended",
+      "field": "property",
+      "expected": "Apartment 502, City Towers, Warsak Road, Peshawar",
+      "got": "Apartment 502, City Towers, Warsak Road, Peshawar",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "04_apartment_amended",
+      "field": "monthly_rent",
+      "expected": "55000",
+      "got": "60000",
+      "correct": false,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "04_apartment_amended",
+      "field": "security_deposit",
+      "expected": "180000",
+      "got": "10000",
+      "correct": false,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "04_apartment_amended",
+      "field": "start_date",
+      "expected": "2026-05-01",
+      "got": "2026-05-01",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "04_apartment_amended",
+      "field": "end_date",
+      "expected": "2028-04-30",
+      "got": "2028-04-30",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "04_apartment_amended",
+      "field": "notice_period",
+      "expected": "60 days",
+      "got": "60 days",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "04_apartment_amended",
+      "field": "renewal_terms",
+      "expected": "tenant option",
+      "got": "tenant option",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "05_house_missing_terms",
+      "field": "parties",
+      "expected": "Farzana Bibi; Imran Orakzai",
+      "got": "Farzana Bibi; Imran Orakzai",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "05_house_missing_terms",
+      "field": "property",
+      "expected": "House 9, Lane 2, Faqirabad, Peshawar",
+      "got": "House 9, Lane 2, Faqirabad, Peshawar",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "05_house_missing_terms",
+      "field": "monthly_rent",
+      "expected": "32000",
+      "got": "32000",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "05_house_missing_terms",
+      "field": "security_deposit",
+      "expected": "64000",
+      "got": "64000",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "05_house_missing_terms",
+      "field": "start_date",
+      "expected": "2026-06-10",
+      "got": "2026-06-10",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "05_house_missing_terms",
+      "field": "end_date",
+      "expected": "2027-06-09",
+      "got": "2027-06-09",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "05_house_missing_terms",
+      "field": "notice_period",
+      "expected": null,
+      "got": null,
+      "correct": true,
+      "status": "Not found",
+      "held_out": false
+    },
+    {
+      "contract": "05_house_missing_terms",
+      "field": "renewal_terms",
+      "expected": null,
+      "got": null,
+      "correct": true,
+      "status": "Not found",
+      "held_out": false
+    },
+    {
+      "contract": "06_words_and_lakhs",
+      "field": "parties",
+      "expected": "Asad Ullah Marwat; Danish Raza",
+      "got": "Asad Ullah Marwat; Danish Raza",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "06_words_and_lakhs",
+      "field": "property",
+      "expected": "Bungalow 7-A, Old Bara Road, Peshawar Cantonment",
+      "got": null,
+      "correct": false,
+      "status": "Not found",
+      "held_out": false
+    },
+    {
+      "contract": "06_words_and_lakhs",
+      "field": "monthly_rent",
+      "expected": "120000",
+      "got": "120000",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "06_words_and_lakhs",
+      "field": "security_deposit",
+      "expected": "360000",
+      "got": "360000",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "06_words_and_lakhs",
+      "field": "start_date",
+      "expected": "2026-07-01",
+      "got": null,
+      "correct": false,
+      "status": "Not found",
+      "held_out": false
+    },
+    {
+      "contract": "06_words_and_lakhs",
+      "field": "end_date",
+      "expected": "2028-06-30",
+      "got": null,
+      "correct": false,
+      "status": "Not found",
+      "held_out": false
+    },
+    {
+      "contract": "06_words_and_lakhs",
+      "field": "notice_period",
+      "expected": "3 months",
+      "got": "3 months",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "06_words_and_lakhs",
+      "field": "renewal_terms",
+      "expected": "by agreement",
+      "got": null,
+      "correct": false,
+      "status": "Not found",
+      "held_out": false
+    },
+    {
+      "contract": "07_student_room",
+      "field": "parties",
+      "expected": "Sajid Bangash; Hamza Yousafzai",
+      "got": null,
+      "correct": false,
+      "status": "Not found",
+      "held_out": false
+    },
+    {
+      "contract": "07_student_room",
+      "field": "property",
+      "expected": "Room 12, second floor, Khyber Student Lodge, Jamrud Road, Peshawar",
+      "got": null,
+      "correct": false,
+      "status": "Not found",
+      "held_out": false
+    },
+    {
+      "contract": "07_student_room",
+      "field": "monthly_rent",
+      "expected": "12000",
+      "got": "12000",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "07_student_room",
+      "field": "security_deposit",
+      "expected": "12000",
+      "got": "12000",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "07_student_room",
+      "field": "start_date",
+      "expected": "2026-09-01",
+      "got": "2026-09-01",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "07_student_room",
+      "field": "end_date",
+      "expected": "2027-06-30",
+      "got": "2027-06-30",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "07_student_room",
+      "field": "notice_period",
+      "expected": "15 days",
+      "got": "15 days",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "07_student_room",
+      "field": "renewal_terms",
+      "expected": "no renewal",
+      "got": "no renewal",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "08_yearly_rent",
+      "field": "parties",
+      "expected": "Nasreen Gul; Fawad Khalil",
+      "got": "Nasreen Gul; Fawad Khalil",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "08_yearly_rent",
+      "field": "property",
+      "expected": "House 88, Sector E-2, Phase 1, Hayatabad, Peshawar",
+      "got": "House 88, Sector E-2, Phase 1, Hayatabad, Peshawar",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "08_yearly_rent",
+      "field": "monthly_rent",
+      "expected": "50000",
+      "got": "600000",
+      "correct": false,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "08_yearly_rent",
+      "field": "security_deposit",
+      "expected": "100000",
+      "got": "100000",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "08_yearly_rent",
+      "field": "start_date",
+      "expected": "2026-10-01",
+      "got": "2026-10-01",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "08_yearly_rent",
+      "field": "end_date",
+      "expected": "2027-09-30",
+      "got": "2027-09-30",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "08_yearly_rent",
+      "field": "notice_period",
+      "expected": "90 days",
+      "got": "90 days",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "08_yearly_rent",
+      "field": "renewal_terms",
+      "expected": "automatic",
+      "got": "automatic",
+      "correct": true,
+      "status": "Verified",
+      "held_out": false
+    },
+    {
+      "contract": "09_heldout_shop_flat",
+      "field": "parties",
+      "expected": "Rizwan Akhtar; Saima Wazir",
+      "got": "Rizwan Akhtar; Saima Wazir",
+      "correct": true,
+      "status": "Verified",
+      "held_out": true
+    },
+    {
+      "contract": "09_heldout_shop_flat",
+      "field": "property",
+      "expected": "First floor, Al-Madina Plaza, Kohat Road, Peshawar",
+      "got": null,
+      "correct": false,
+      "status": "Not found",
+      "held_out": true
+    },
+    {
+      "contract": "09_heldout_shop_flat",
+      "field": "monthly_rent",
+      "expected": "41000",
+      "got": null,
+      "correct": false,
+      "status": "Not found",
+      "held_out": true
+    },
+    {
+      "contract": "09_heldout_shop_flat",
+      "field": "security_deposit",
+      "expected": "82000",
+      "got": null,
+      "correct": false,
+      "status": "Not found",
+      "held_out": true
+    },
+    {
+      "contract": "09_heldout_shop_flat",
+      "field": "start_date",
+      "expected": "2026-11-16",
+      "got": "2026-11-16",
+      "correct": true,
+      "status": "Verified",
+      "held_out": true
+    },
+    {
+      "contract": "09_heldout_shop_flat",
+      "field": "end_date",
+      "expected": "2027-11-15",
+      "got": null,
+      "correct": false,
+      "status": "Not found",
+      "held_out": true
+    },
+    {
+      "contract": "09_heldout_shop_flat",
+      "field": "notice_period",
+      "expected": "45 days",
+      "got": null,
+      "correct": false,
+      "status": "Not found",
+      "held_out": true
+    },
+    {
+      "contract": "09_heldout_shop_flat",
+      "field": "renewal_terms",
+      "expected": "tenant option",
+      "got": null,
+      "correct": false,
+      "status": "Not found",
+      "held_out": true
+    },
+    {
+      "contract": "10_heldout_house_gaps",
+      "field": "parties",
+      "expected": "Zahid Mohmand; Shahzaib Tareen",
+      "got": "Zahid Mohmand; Shahzaib Tareen",
+      "correct": true,
+      "status": "Verified",
+      "held_out": true
+    },
+    {
+      "contract": "10_heldout_house_gaps",
+      "field": "property",
+      "expected": "House 31, Canal View, Charsadda Road, Peshawar",
+      "got": null,
+      "correct": false,
+      "status": "Not found",
+      "held_out": true
+    },
+    {
+      "contract": "10_heldout_house_gaps",
+      "field": "monthly_rent",
+      "expected": "47000",
+      "got": "50000",
+      "correct": false,
+      "status": "Verified",
+      "held_out": true
+    },
+    {
+      "contract": "10_heldout_house_gaps",
+      "field": "security_deposit",
+      "expected": "94000",
+      "got": "94000",
+      "correct": true,
+      "status": "Verified",
+      "held_out": true
+    },
+    {
+      "contract": "10_heldout_house_gaps",
+      "field": "start_date",
+      "expected": "2026-12-05",
+      "got": null,
+      "correct": false,
+      "status": "Not found",
+      "held_out": true
+    },
+    {
+      "contract": "10_heldout_house_gaps",
+      "field": "end_date",
+      "expected": null,
+      "got": null,
+      "correct": true,
+      "status": "Not found",
+      "held_out": true
+    },
+    {
+      "contract": "10_heldout_house_gaps",
+      "field": "notice_period",
+      "expected": "1 months",
+      "got": null,
+      "correct": false,
+      "status": "Not found",
+      "held_out": true
+    },
+    {
+      "contract": "10_heldout_house_gaps",
+      "field": "renewal_terms",
+      "expected": null,
+      "got": null,
+      "correct": true,
+      "status": "Not found",
+      "held_out": true
+    }
+  ]
+}

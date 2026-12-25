@@ -1,0 +1,102 @@
+{
+  "01_house_hayatabad": {
+    "parties": "Kamran Yousaf; Bilal Shinwari",
+    "property": "House 14, Street 6, Phase 3, Hayatabad, Peshawar",
+    "monthly_rent": "45000",
+    "security_deposit": "90000",
+    "start_date": "2026-01-01",
+    "end_date": "2026-12-31",
+    "notice_period": "2 months",
+    "renewal_terms": "by agreement"
+  },
+  "02_flat_university_town": {
+    "parties": "Shazia Durrani; Hira Afridi",
+    "property": "Flat 3-B, Rose Apartments, University Town, Peshawar",
+    "monthly_rent": "38500",
+    "security_deposit": "77000",
+    "start_date": "2026-02-15",
+    "end_date": "2027-01-14",
+    "notice_period": "30 days",
+    "renewal_terms": "automatic"
+  },
+  "03_portion_gulbahar": {
+    "parties": "Noor Rehman; Waqas Mehmood",
+    "property": "Upper portion of House 221, Gulbahar No. 2, Peshawar",
+    "monthly_rent": "28000",
+    "security_deposit": null,
+    "start_date": "2026-04-01",
+    "end_date": "2027-03-31",
+    "notice_period": "1 months",
+    "renewal_terms": "no renewal"
+  },
+  "04_apartment_amended": {
+    "parties": "Tariq Jamil Khattak; Usman Ghani",
+    "property": "Apartment 502, City Towers, Warsak Road, Peshawar",
+    "monthly_rent": "55000",
+    "security_deposit": "180000",
+    "start_date": "2026-05-01",
+    "end_date": "2028-04-30",
+    "notice_period": "60 days",
+    "renewal_terms": "tenant option"
+  },
+  "05_house_missing_terms": {
+    "parties": "Farzana Bibi; Imran Orakzai",
+    "property": "House 9, Lane 2, Faqirabad, Peshawar",
+    "monthly_rent": "32000",
+    "security_deposit": "64000",
+    "start_date": "2026-06-10",
+    "end_date": "2027-06-09",
+    "notice_period": null,
+    "renewal_terms": null
+  },
+  "06_words_and_lakhs": {
+    "parties": "Asad Ullah Marwat; Danish Raza",
+    "property": "Bungalow 7-A, Old Bara Road, Peshawar Cantonment",
+    "monthly_rent": "120000",
+    "security_deposit": "360000",
+    "start_date": "2026-07-01",
+    "end_date": "2028-06-30",
+    "notice_period": "3 months",
+    "renewal_terms": "by agreement"
+  },
+  "07_student_room": {
+    "parties": "Sajid Bangash; Hamza Yousafzai",
+    "property": "Room 12, second floor, Khyber Student Lodge, Jamrud Road, Peshawar",
+    "monthly_rent": "12000",
+    "security_deposit": "12000",
+    "start_date": "2026-09-01",
+    "end_date": "2027-06-30",
+    "notice_period": "15 days",
+    "renewal_terms": "no renewal"
+  },
+  "08_yearly_rent": {
+    "parties": "Nasreen Gul; Fawad Khalil",
+    "property": "House 88, Sector E-2, Phase 1, Hayatabad, Peshawar",
+    "monthly_rent": "50000",
+    "security_deposit": "100000",
+    "start_date": "2026-10-01",
+    "end_date": "2027-09-30",
+    "notice_period": "90 days",
+    "renewal_terms": "automatic"
+  },
+  "09_heldout_shop_flat": {
+    "parties": "Rizwan Akhtar; Saima Wazir",
+    "property": "First floor, Al-Madina Plaza, Kohat Road, Peshawar",
+    "monthly_rent": "41000",
+    "security_deposit": "82000",
+    "start_date": "2026-11-16",
+    "end_date": "2027-11-15",
+    "notice_period": "45 days",
+    "renewal_terms": "tenant option"
+  },
+  "10_heldout_house_gaps": {
+    "parties": "Zahid Mohmand; Shahzaib Tareen",
+    "property": "House 31, Canal View, Charsadda Road, Peshawar",
+    "monthly_rent": "47000",
+    "security_deposit": "94000",
+    "start_date": "2026-12-05",
+    "end_date": null,
+    "notice_period": "1 months",
+    "renewal_terms": null
+  }
+}
